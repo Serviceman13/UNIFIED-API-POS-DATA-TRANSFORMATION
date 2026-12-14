@@ -1,0 +1,1 @@
+In this assignment I learned how an ETL pipeline can retrieve data from two different formats, JSON and XML, and combine them into a singular API. I used curl commands to verify the transformation for both items and orders. This assignment helped me better understand data transformation, serialization, and interoperability. 
